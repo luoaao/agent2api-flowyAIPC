@@ -2,10 +2,10 @@
   "id": "agent2api-wasm-flowyaipc",
   "name": "Flowy AIPC",
   "description": "接入 Flowy AIPC（server.flowyaipc.com 工作区接口）：网页登录 JWT 直连对话（无需 API Key），邮箱验证码登录、模型目录、积分余额查询；对话走 OpenAI 兼容 SSE（含推理），支持文本模拟工具调用。",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "protocol": 1,
   "license": "MIT",
-  "provider_category": "web",
+  "provider_category": "agent",
   "providers": [
     {
       "id": "flowyaipc",
